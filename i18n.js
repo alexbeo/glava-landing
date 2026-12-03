@@ -13,13 +13,13 @@ window.GLAVA_EN = {
   'nav.faq': 'FAQ',
   'nav.cta': 'Early access',
 
-  'hero.eyebrow': 'AI organizer for law offices · Serbia',
-  'hero.h1': 'An office that thinks with you. AI that <span class="mark">shows the&nbsp;page</span> for every claim.',
-  'hero.lede': 'Glava keeps matters, deadlines and files in order. Its AI reads incoming acts, prepares drafts and answers questions about the matter and the law — <strong>every claim comes with a quote from the source</strong>. Anything that changes a matter is only proposed: the lawyer has the final word.',
+  'hero.eyebrow': 'First ten law offices programme · applications until 31 March 2027',
+  'hero.h1': 'Six months on your own matters. <span class="mark">Then&nbsp;decide</span>.',
+  'hero.lede': 'Glava keeps matters, deadlines and files in order, and its AI shows a quote from the source for every claim. The first ten offices use it free for six months, no card: <strong>we enter your matters and deadlines ourselves, within five working days</strong>, and you keep your paper diary in parallel for the first three months. The product is new and has no paying clients yet.',
   'hero.cta1': 'Request early access',
   'hero.cta2': 'Try it now',
-  'hero.p1': 'On your own server or in the cloud',
-  'hero.p2': 'Local models for strictly confidential files',
+  'hero.p1': 'You get all your matters back within three working days — it is in the contract',
+  'hero.p2': 'You work directly with the founder: name and phone number are in the contract',
   'hero.p3': 'Interface, OCR and search in Cyrillic and Latin script',
 
   'demo.bar': 'Matter 1/2026 · AI · Question about the matter',
