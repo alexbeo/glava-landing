@@ -1,6 +1,6 @@
 /* English texts. Serbian (Latin) is the source and lives in index.html. */
 window.GLAVA_EN = {
-  'meta.title': 'Glava — AI organizer for law offices',
+  'meta.title': 'Glava — organizer for lawyers: first ten offices programme',
   'meta.desc': 'Glava is a law office organizer with AI built into the matter. First ten offices: six months free, we enter your matters and deadlines. Applications until 31 March 2027.',
   'skip': 'Skip to content',
   'nav.aria': 'Main navigation',
