@@ -31,7 +31,8 @@ window.GLAVA_DATA = (function () {
     thisProduct: ['ovaj proizvod', 'this product'],
     copied: ['Kopirano', 'Copied'],
     copy: ['Kopiraj tekst', 'Copy text'],
-    mailSubject: ['Prijava za rani pristup — Glava', 'Early access request — Glava'],
+    mailSubject: ['Prijava za probni pristup — Glava', 'Trial access request — Glava'],
+    mBar: ['Advokatska komora', 'Bar association'],
     mName: ['Ime i prezime', 'Full name'],
     mFirm: ['Kancelarija', 'Law office'],
     mEmail: ['E-pošta', 'E-mail'],
@@ -109,9 +110,9 @@ window.GLAVA_DATA = (function () {
     { l: ['Dnevnik sa heš-lancem, 2FA', 'Hash-chained journal, 2FA'], c: [['y'], ['u'], ['p', ['istorija izmena; 2FA „u planu“', 'change history; 2FA “planned”'], [1]], ['p', ['SSO', 'SSO'], [9]], ['p', ['dnevnik izmena', 'change log'], [10]], ['u'], ['u'], ['p', ['dnevnik, 2FA', 'log, 2FA'], [18]], ['p', ['audit log, SSO', 'audit log, SSO'], [28]]] },
     { l: ['Interfejs: ćirilica, latinica, engleski, ruski', 'Interface: Cyrillic, Latin, English, Russian'], c: [['y'], ['p', ['srpski; iOS: srpski, bosanski, engleski', 'Serbian; iOS: Serbian, Bosnian, English'], [17]], ['p', S], ['p', ['izdanja za Srbiju i Crnu Goru', 'editions for Serbia and Montenegro'], [3]], ['p', S], ['p', S], ['p', ['srpski, engleski', 'Serbian, English'], [14]], ['u', ['samo prevod pregledača', 'browser translation only'], [26], 1], ['u', '', [29]]] },
     { l: ['Izolacija podataka kancelarije', 'Isolation of office data'], c: [['y', ['zasebna šema baze', 'separate database schema']], ['u'], ['y', ['RLS', 'RLS'], [1]], ['u'], ['u'], ['p', '', [13]], ['u'], ['u'], ['u']] },
+    { l: ['Fakturisanje: računi, uplate, vreme', 'Invoicing: invoices, payments, time'], c: [['y'], ['p', ['Kancelarko', 'Kancelarko'], [16]], ['y', '', [1]], ['y', '', [3]], ['y', '', [10]], ['u'], ['y', '', [14]], ['y', '', [24]], ['u']] },
     { g: ['Gde su drugi jači', 'Where others are stronger'] },
     { l: ['Pravna baza i AI asistent za propise', 'Legal database and AI assistant for legislation'], c: [['p', ['bazu pune operater i kancelarija; odgovor sa doslovnim citatom', 'filled by the operator and the office; answers with verbatim quotes']], ['y', '', [15]], ['u'], ['y', '', [6]], ['u'], ['u'], ['u'], ['p', ['vLex', 'vLex'], [32]], ['p', ['Knowledge', 'Knowledge'], [27]]] },
-    { l: ['Fakturisanje', 'Invoicing'], c: [['n', ['u planu', 'planned']], ['p', ['Kancelarko', 'Kancelarko'], [16]], ['y', '', [1]], ['y', '', [3]], ['y', '', [10]], ['u'], ['y', '', [14]], ['y', '', [24]], ['u']] },
     { l: ['Mobilna aplikacija', 'Mobile app'], c: [['n'], ['y', '', [17]], ['u'], ['p', ['PWA', 'PWA'], [8]], ['n', '', [10]], ['y', '', [13]], ['n', '', [14]], ['y', '', [24]], ['y', '', [31]]] }
   ];
   var SOURCES = [

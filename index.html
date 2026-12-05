@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Glava — organizer za advokate: program prvih deset kancelarija</title>
-<meta name="description" content="Glava — organizer advokatske kancelarije sa AI-jem u predmetu. Prvih deset kancelarija: šest meseci besplatno, predmete i rokove unosimo mi. Prijave do 31. 3. 2027.">
-<meta property="og:title" content="Glava — organizer za advokate: program prvih deset kancelarija">
-<meta property="og:description" content="Program prvih deset kancelarija: šest meseci besplatno, bez kartice. Predmete i rokove unosimo mi, za pet radnih dana. Prijave do 31. 3. 2027.">
+<title>Glava — pomoćnik advokata: pročita sudski akt i pokaže obračun roka</title>
+<meta name="description" content="Glava pročita sudski akt i pokaže kako je izračunat rok; potvrđujete vi. Organizer advokatske kancelarije: predmeti, rokovi, troškovnik i računi. Prva tri predmeta besplatno, po prijavi.">
+<meta property="og:title" content="Glava — pročita sudski akt i pokaže obračun roka">
+<meta property="og:description" content="Pročita akt i pokaže obračun roka, korak po korak. Potvrđujete vi. Prva tri predmeta besplatno: po prijavi, bez kartice.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://alexbeo.github.io/glava-landing/">
-<meta property="og:image" content="https://alexbeo.github.io/glava-landing/img/og-prvih-deset.png">
+<meta property="og:image" content="https://alexbeo.github.io/glava-landing/img/og-tri-predmeta.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Glava — program prvih deset kancelarija: šest meseci na vašim predmetima, pa odlučite. Prijave do 31. 3. 2027.">
+<meta property="og:image:alt" content="Glava pročita sudski akt i pokaže obračun roka. Potvrđujete vi. Prva tri predmeta besplatno, po prijavi.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#15202E">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2315202E'/%3E%3Crect x='14' y='44' width='36' height='7' rx='2' fill='%23FFE45C'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-size='38' font-weight='700' fill='%23F5F0E6'%3EG%3C/text%3E%3C/svg%3E">
@@ -33,11 +33,13 @@
       <b>Glava</b>
     </a>
     <nav class="nav" id="nav" aria-label="Glavna navigacija" data-i18n-aria="nav.aria">
+      <a href="#rok" data-i18n="nav.rok">Rokovi</a>
+      <a href="#kancelarija" data-i18n="nav.office">Kancelarija</a>
+      <a href="#naplata" data-i18n="nav.bill">Naplata</a>
       <a href="#ai" data-i18n="nav.ai">AI</a>
       <a href="#poverljivost" data-i18n="nav.priv">Poverljivost</a>
-      <a href="#kancelarija" data-i18n="nav.office">Kancelarija</a>
       <a href="#poredjenje" data-i18n="nav.cmp">Poređenje</a>
-      <a href="#uvodjenje" data-i18n="nav.start">Uvođenje</a>
+      <a href="#uvodjenje" data-i18n="nav.start">Početak</a>
       <a href="#pitanja" data-i18n="nav.faq">Pitanja</a>
     </nav>
     <div class="top-right">
@@ -45,7 +47,7 @@
         <button type="button" data-lang="sr" aria-pressed="true">SR</button>
         <button type="button" data-lang="en" aria-pressed="false">EN</button>
       </div>
-      <a class="btn btn-mark btn-sm" href="#prijava" data-i18n="nav.cta">Rani pristup</a>
+      <a class="btn btn-mark btn-sm" href="#prijava" data-i18n="nav.cta">Probni pristup</a>
       <button class="burger" type="button" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Meni" data-i18n-aria="nav.menu"><i></i><i></i><i></i></button>
     </div>
   </div>
@@ -57,17 +59,17 @@
 <section class="hero ink">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow reveal" data-i18n="hero.eyebrow">Program prvih deset kancelarija · prijave do 31. 3. 2027.</p>
-      <h1 class="reveal" data-i18n-html="hero.h1">Šest meseci na vašim predmetima. <span class="mark">Pa&nbsp;odlučite</span>.</h1>
-      <p class="lede reveal" data-i18n-html="hero.lede">Glava vodi predmete, rokove i spise, a njen AI uz svaku tvrdnju pokazuje citat iz izvora. Prvih deset kancelarija koristi je šest meseci besplatno, bez kartice: <strong>predmete i rokove unosimo mi, za pet radnih dana</strong>, a rokovnik vodite paralelno prva tri meseca. Program je nov i još nema klijenata koji plaćaju.</p>
+      <p class="eyebrow reveal" data-i18n="hero.eyebrow">Prva tri predmeta besplatno · po prijavi, bez kartice</p>
+      <h1 class="reveal" data-i18n-html="hero.h1">Glava pročita sudski akt i pokaže obračun roka. <span class="mark">Potvrđujete&nbsp;vi</span>.</h1>
+      <p class="lede reveal" data-i18n-html="hero.lede">Presuda stigne skenirana ili mejlom. Glava je pretvori u tekst, pročita sud, broj i datum i pripremi predlog roka sa obračunom korak po korak. <strong>U kalendar rok ulazi tek kada ga potvrdite.</strong> Prva tri predmeta vodite besplatno, sa svim funkcijama i bez vremenskog ograničenja. Proizvod je nov i još nema klijenata koji plaćaju.</p>
       <div class="cta-row reveal">
-        <a class="btn btn-mark" href="#prijava"><span data-i18n="hero.cta1">Zatražite rani pristup</span>
+        <a class="btn btn-mark" href="#prijava"><span data-i18n="hero.cta1">Zatražite probni pristup</span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
-        <a class="btn btn-ghost" href="#demo" data-i18n="hero.cta2">Isprobajte odmah</a>
+        <a class="btn btn-ghost" href="#rok" data-i18n="hero.cta2">Pogledajte obračun roka</a>
       </div>
       <ul class="hero-points reveal">
-        <li data-i18n="hero.p1">Sve vaše predmete dobijate nazad za tri radna dana — piše u ugovoru</li>
-        <li data-i18n="hero.p2">Radite direktno sa osnivačem: ime i telefon su u ugovoru</li>
+        <li data-i18n="hero.p1">Pet pravila parničnog postupka potvrdio je pravnik; ostala nose oznaku „zahteva proveru“</li>
+        <li data-i18n="hero.p2">Rokovi i podsetnici za unete predmete rade i kada iskoristite sva tri</li>
         <li data-i18n="hero.p3">Interfejs, OCR i pretraga na ćirilici i latinici</li>
       </ul>
     </div>
@@ -97,11 +99,112 @@
 
   <div class="wrap">
     <div class="facts reveal">
-      <div class="fact"><b data-count="32">32</b><span data-i18n="fact.1">pravila za procesne rokove (ZPP, ZKP, ZUP, ZIO, ZUS) sa protokolom obračuna</span></div>
+      <div class="fact"><b data-count="32">32</b><span data-i18n="fact.1">pravila za procesne rokove (ZPP, ZKP, ZUP, ZIO, ZUS) sa protokolom obračuna; pet je potvrdio pravnik</span></div>
       <div class="fact"><b data-count="4">4</b><span data-i18n="fact.2">klase poverljivosti — model se bira prema klasi podataka</span></div>
       <div class="fact"><b data-count="2">2</b><span data-i18n="fact.3">provere odgovora po pravu: doslovni citat, pa druga provera modelom</span></div>
       <div class="fact"><b><i data-count="9">9</i>+<i data-count="5">5</i></b><span data-i18n="fact.4">obrazaca dokumenata i izveštaja u početnoj biblioteci</span></div>
     </div>
+  </div>
+</section>
+
+<!-- ROK -->
+<section class="sec paper rok" id="rok">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker" data-i18n="rk.kicker">Od akta do roka</p>
+      <h2 data-i18n-html="rk.h2">Vi proveravate obračun, <span class="mark">ne računate iznova</span></h2>
+      <p data-i18n="rk.lede">Glava ne odlučuje umesto vas. Pročita akt, predloži rok i pokaže svaki korak obračuna: dan dostave, tok roka, praznike i pomeranje na radni dan. Zapis nastaje tek kada ga potvrdite.</p>
+    </div>
+    <ol class="steps reveal">
+      <li><b data-i18n="rk.s1">Akt stiže</b><span data-i18n="rk.s1d">Otpremite sken ili fotografiju, ili akt stigne mejlom u sanduče kancelarije.</span></li>
+      <li><b data-i18n="rk.s2">Glava priprema predlog</b><span data-i18n="rk.s2d">Sud, broj i datum akta — svako polje sa citatom. Rok računa kalkulator po pravilu zakona, ne model. Datum dostave unosite vi.</span></li>
+      <li><b data-i18n="rk.s3">Vi potvrđujete</b><span data-i18n="rk.s3d">Rok ulazi u kalendar tek posle potvrde advokata ili pripravnika; podsetnici stižu mejlom.</span></li>
+    </ol>
+    <div class="deadline reveal" id="deadline">
+      <div class="dl-text">
+        <p class="kicker" data-i18n="dl.kicker">Probajte</p>
+        <h3 data-i18n="dl.h">Rok računa kalkulator — korak po korak</h3>
+        <p data-i18n="dl.p">Izaberite datum dostave presude i pogledajte protokol obračuna roka za žalbu.</p>
+        <div class="dl-picks" role="group" aria-label="Datum dostave" data-i18n-aria="dl.aria">
+          <button type="button" data-d="0" aria-pressed="true">23.12.2026.</button>
+          <button type="button" data-d="1" aria-pressed="false">20.11.2026.</button>
+          <button type="button" data-d="2" aria-pressed="false">12.11.2026.</button>
+        </div>
+        <p class="dl-note" data-i18n="dl.note">Primer obračuna. U aplikaciji: 32 pravila, praznici (uključujući pravoslavni Uskrs) i protokol uz član zakona. Pet pravila parničnog postupka — odgovor na tužbu, žalba protiv presude i odgovor na žalbu, sa meničnim sporovima — potvrdio je pravnik; ostala nose oznaku „zahteva proveru“ dok ih advokat ne potvrdi. Za rok uvek odgovara advokat.</p>
+      </div>
+      <div class="dl-proto" aria-live="polite">
+        <div class="dl-rule"><span data-i18n="dl.rule">Žalba protiv presude · 15 dana · ZPP</span></div>
+        <ol id="dlSteps"></ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KANCELARIJA -->
+<section class="sec paper-2" id="kancelarija">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker" data-i18n="of.kicker">Organizer</p>
+      <h2 data-i18n-html="of.h2">Cela kancelarija <span class="mark">na jednom mestu</span></h2>
+      <p data-i18n="of.lede">Sve što advokat vodi svakog dana, po srpskoj praksi i po uzoru na pravila Advokatske komore o kancelarijskom poslovanju.</p>
+    </div>
+
+    <div class="cards reveal">
+      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h2M16 12h0M8 16h2M12 16h2"/></svg><h3 data-i18n="of.c5">Kalkulatori</h3><p data-i18n="of.c5d">Procesni rokovi sa protokolom obračuna, advokatska tarifa (poeni i iznos), sudske takse po vrednosti spora. Podaci tarife i taksi nose oznaku „zahteva proveru“ dok ih advokat ne potvrdi.</p></article>
+      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg><h3 data-i18n="of.c6">Troškovnik i zahtev za naknadu</h3><p data-i18n="of.c6d">Radnje po advokatskoj tarifi, putni troškovi, PDV. Zahtev za naknadu troškova jednim dugmetom — i upozorenje kada više nije aktuelan.</p></article>
+      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="5"/><circle cx="15" cy="15" r="5"/></svg><h3 data-i18n="of.c3">Sukob interesa pre prvog koraka</h3><p data-i18n="of.c3d">Provera po imenu, JMBG-u i PIB-u pri otvaranju predmeta i dodavanju stranke. Odluka i obrazloženje idu u dnevnik.</p></article>
+      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M4 10h16M9 5v14"/></svg><h3 data-i18n="of.c1">Upisnik stranaka i delovodnik</h3><p data-i18n="of.c1d">Fizička i pravna lica, JMBG i PIB. Primljena i poslata pismena, numeracija po predmetu, izvoz u Excel.</p></article>
+      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h6l2 2h10v10H3z"/></svg><h3 data-i18n="of.c2">Predmet kao centar svega</h3><p data-i18n="of.c2d">Stranke, rokovi i ročišta, delovodnik, dokumenti, AI, troškovnik, računi i vreme. Tim i vidljivost: cela kancelarija ili samo tim.</p></article>
+      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg><h3 data-i18n="of.c4">Kalendar i podsetnici</h3><p data-i18n="of.c4d">Ročišta, rokovi, sastanci i zadaci. Upozorenje na preklapanje, pretplata na kalendar (ICS) za telefon i Outlook, podsetnici mejlom.</p></article>
+      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><circle cx="11" cy="14" r="2.5"/><path d="M13 16l2.5 2.5"/></svg><h3 data-i18n="of.c7">Dokumenti, OCR i pretraga</h3><p data-i18n="of.c7d">Prepoznavanje teksta na ćirilici i latinici, pretraga po rečima i značenju, verzije dokumenata, arhivski PDF/A.</p></article>
+      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h8M8 16h4"/></svg><h3 data-i18n="of.c8">Šabloni dokumenata</h3><p data-i18n="of.c8d">Običan DOCX sa poljima iz predmeta. Jedan šablon daje dokument na latinici ili ćirilici; datum i iznos i slovima. Početna biblioteka: punomoćje, tužba, žalba i drugi obrasci.</p></article>
+      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16"/><path d="M8 16v-5M12 16V8M16 16v-7"/></svg><h3 data-i18n="of.c9">Izveštaji</h3><p data-i18n="of.c9d">Stanje predmeta, troškovnik, delovodnik, rokovi i ročišta za period, registar predmeta — kao DOCX i PDF/A.</p></article>
+      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M5 7h14M5 7l-2 6h4zM19 7l-2 6h4z"/><path d="M8 20h8"/></svg><h3 data-i18n="of.c10">Pravna baza</h3><p data-i18n="of.c10d">Propisi u redakcijama na dan, sudska praksa i mišljenja organa. Pretraga „član 20“, „члан 20“ i „clan 20“ nalazi isto.</p></article>
+    </div>
+
+    <div class="gallery reveal">
+      <figure class="shot"><div class="bar"><i></i><i></i><i></i><span>Kalkulatori</span></div><img src="img/05-kalkulatori.webp" width="1440" height="1290" loading="lazy" alt="Kalkulatori: rok za žalbu sa protokolom obračuna, advokatska tarifa i sudska taksa." data-i18n-alt="of.g1"></figure>
+      <figure class="shot"><div class="bar"><i></i><i></i><i></i><span>Novi predmet</span></div><img src="img/07-sukob-interesa.webp" width="1440" height="900" loading="lazy" alt="Provera sukoba interesa pri otvaranju novog predmeta." data-i18n-alt="of.g2"></figure>
+      <figure class="shot"><div class="bar"><i></i><i></i><i></i><span>Kalendar</span></div><img src="img/06-kalendar.webp" width="1440" height="900" loading="lazy" alt="Mesečni kalendar sa ročištima, rokovima, sastancima i zadacima." data-i18n-alt="of.g3"></figure>
+      <figure class="shot"><div class="bar"><i></i><i></i><i></i><span>Troškovnik</span></div><img src="img/08-troskovnik.webp" width="1440" height="900" loading="lazy" alt="Troškovnik predmeta sa poenima i iznosima po tarifi." data-i18n-alt="of.g4"></figure>
+    </div>
+    <p class="gallery-cap reveal" data-i18n="of.gcap">Snimci ekrana iz demo instalacije sa izmišljenim strankama i predmetima. Kliknite na snimak da ga uvećate.</p>
+
+    <div class="langs reveal">
+      <b lang="sr-Cyrl">Ћирилица</b><b>Latinica</b><b>English</b><b lang="ru">Русский</b>
+      <span data-i18n="of.langs">Svaki korisnik bira jezik interfejsa. Svetla i tamna tema.</span>
+    </div>
+  </div>
+</section>
+
+<!-- NAPLATA -->
+<section class="sec ink" id="naplata">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker" data-i18n="bl.kicker">Naplata</p>
+      <h2 data-i18n-html="bl.h2">Od troškovnika do uplate — <span class="mark">bez prepisivanja</span></h2>
+      <p data-i18n="bl.lede">Račun nastaje iz onoga što je već u predmetu: radnje po tarifi, upisano vreme, paušal i troškovi. Glava vodi i uplate, avanse i dugovanja.</p>
+    </div>
+
+    <div class="cards reveal">
+      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h7M9 16h7"/></svg><h3 data-i18n="bl.c1">Račun iz predmeta</h3><p data-i18n="bl.c1d">Stavke dolaze iz troškovnika predmeta; dodajete fiksnu nagradu, trošak ili ručnu stavku. Pregled računa stoji pored nacrta i menja se sa svakom izmenom.</p></article>
+      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6" height="6"/><rect x="14" y="4" width="6" height="6"/><rect x="4" y="14" width="6" height="6"/><path d="M14 14h2v2M20 14v6h-6M17 17h0"/></svg><h3 data-i18n="bl.c2">PDF sa NBS IPS QR kodom</h3><p data-i18n="bl.c2d">Izdat račun dobija broj i PDF sa QR kodom za plaćanje na preostali iznos. Kod se pravi u aplikaciji, bez spoljnih servisa.</p></article>
+      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16"/><path d="M8 16v-3M12 16V9M16 16v-9"/></svg><h3 data-i18n="bl.c3">Uplate i dugovanja</h3><p data-i18n="bl.c3d">Uplata se unosi sa već upisanim preostalim iznosom. Dugovanja po klijentu i po danima kašnjenja: do 30, 31–60 i preko 60 dana.</p></article>
+      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg><h3 data-i18n="bl.c4">Vreme i tajmer</h3><p data-i18n="bl.c4d">Tajmer u predmetu i brz unos: 1:12, 1.5, 90m ili 2h. Cena sata po izdavaocu, klijentu ili predmetu; nefakturisano vreme ulazi u račun.</p></article>
+      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4M8 14h3M8 17h6"/></svg><h3 data-i18n="bl.c5">Paušal i računi za mesec</h3><p data-i18n="bl.c5d">Plan paušala svakog meseca pravi nacrt računa — ne izdaje ga sam. Ekran „Mesec“ prikazuje nefakturisan rad i paušale; jedan račun može da obuhvati više predmeta istog klijenta.</p></article>
+      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v12H4z"/><path d="M4 11h16M8 15h3"/></svg><h3 data-i18n="bl.c6">Predračun i avans</h3><p data-i18n="bl.c6d">Predračun ima svoje brojeve i ne ulazi u dugovanja. Uplata po predračunu vodi se kao avans, uz avansni račun kada je uključen; konačni račun se umanjuje za avans.</p></article>
+      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg><h3 data-i18n="bl.c7">Slanje i podsetnici</h3><p data-i18n="bl.c7d">Račun šaljete klijentu mejlom iz aplikacije, sa PDF-om u prilogu; tekst vidite pre slanja. Podsetnici za neplaćene račune stižu po rasporedu, a automatsko slanje je isključeno dok ga ne uključite.</p></article>
+      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12a7 7 0 1 0 2-5"/><path d="M5 4v4h4"/></svg><h3 data-i18n="bl.c8">Storno umesto brisanja</h3><p data-i18n="bl.c8d">Izdat račun se ne menja i ne briše. Greška se ispravlja stornom sa obrazloženjem; „Storniraj i ispravi“ odmah pravi nacrt kopije.</p></article>
+    </div>
+
+    <div class="gallery reveal">
+      <figure class="shot"><div class="bar"><i></i><i></i><i></i><span>Nacrt računa</span></div><img src="img/17-racun-nacrt.webp" width="1440" height="900" loading="lazy" alt="Nacrt računa sa pregledom i NBS IPS QR kodom." data-i18n-alt="bl.g1"></figure>
+      <figure class="shot"><div class="bar"><i></i><i></i><i></i><span>Račun</span></div><img src="img/18-racun-avans.webp" width="1440" height="900" loading="lazy" alt="Izdat račun sa uračunatim avansom i preostalim iznosom za uplatu." data-i18n-alt="bl.g2"></figure>
+      <figure class="shot"><div class="bar"><i></i><i></i><i></i><span>Moje vreme</span></div><img src="img/19-vreme.webp" width="1440" height="900" loading="lazy" alt="Unos vremena i pregled nedelje." data-i18n-alt="bl.g3"></figure>
+      <figure class="shot"><div class="bar"><i></i><i></i><i></i><span>Podsetnici</span></div><img src="img/20-podsetnici.webp" width="1440" height="900" loading="lazy" alt="Podsetnici za neplaćene račune sa dugmadima za slanje." data-i18n-alt="bl.g4"></figure>
+    </div>
+    <p class="gallery-cap reveal" data-i18n="of.gcap">Snimci ekrana iz demo instalacije sa izmišljenim strankama i predmetima. Kliknite na snimak da ga uvećate.</p>
+    <p class="router-note bill-note reveal" data-i18n="bl.note">Šta još nema: slanje e-faktura u SEF. Kada obveznik PDV-a izdaje račun pravnom licu, zakon traži e-fakturu u SEF-u, a PDF iz Glave je ne zamenjuje — aplikacija na to upozorava u nacrtu. Poreska pravila na računu (PDV, avansni račun, napomene) još nisu proverena sa računovođom.</p>
   </div>
 </section>
 
@@ -332,61 +435,6 @@
   </div>
 </section>
 
-<!-- KANCELARIJA -->
-<section class="sec paper" id="kancelarija">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <p class="kicker" data-i18n="of.kicker">Organizer</p>
-      <h2 data-i18n-html="of.h2">Cela kancelarija <span class="mark">na jednom mestu</span></h2>
-      <p data-i18n="of.lede">Sve što advokat vodi svakog dana, po srpskoj praksi i po uzoru na pravila Advokatske komore o kancelarijskom poslovanju.</p>
-    </div>
-
-    <div class="cards reveal">
-      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M4 10h16M9 5v14"/></svg><h3 data-i18n="of.c1">Upisnik stranaka i delovodnik</h3><p data-i18n="of.c1d">Fizička i pravna lica, JMBG i PIB. Primljena i poslata pismena, numeracija po predmetu, izvoz u Excel.</p></article>
-      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h6l2 2h10v10H3z"/></svg><h3 data-i18n="of.c2">Predmet kao centar svega</h3><p data-i18n="of.c2d">Stranke, rokovi i ročišta, delovodnik, dokumenti, AI, troškovnik. Tim i vidljivost: cela kancelarija ili samo tim.</p></article>
-      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="5"/><circle cx="15" cy="15" r="5"/></svg><h3 data-i18n="of.c3">Sukob interesa pre prvog koraka</h3><p data-i18n="of.c3d">Provera po imenu, JMBG-u i PIB-u pri otvaranju predmeta i dodavanju stranke. Odluka i obrazloženje idu u dnevnik.</p></article>
-      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg><h3 data-i18n="of.c4">Kalendar i podsetnici</h3><p data-i18n="of.c4d">Ročišta, rokovi, sastanci i zadaci. Upozorenje na preklapanje, pretplata na kalendar (ICS) za telefon i Outlook, podsetnici mejlom.</p></article>
-      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h2M16 12h0M8 16h2M12 16h2"/></svg><h3 data-i18n="of.c5">Kalkulatori</h3><p data-i18n="of.c5d">Procesni rokovi sa protokolom obračuna, advokatska tarifa (poeni i iznos), sudske takse po vrednosti spora.</p></article>
-      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg><h3 data-i18n="of.c6">Troškovnik i zahtev za naknadu</h3><p data-i18n="of.c6d">Radnje po advokatskoj tarifi, putni troškovi, PDV. Zahtev za naknadu troškova jednim dugmetom — i upozorenje kada više nije aktuelan.</p></article>
-      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><circle cx="11" cy="14" r="2.5"/><path d="M13 16l2.5 2.5"/></svg><h3 data-i18n="of.c7">Dokumenti, OCR i pretraga</h3><p data-i18n="of.c7d">Prepoznavanje teksta na ćirilici i latinici, pretraga po rečima i značenju, verzije dokumenata, arhivski PDF/A.</p></article>
-      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h8M8 16h4"/></svg><h3 data-i18n="of.c8">Šabloni dokumenata</h3><p data-i18n="of.c8d">Običan DOCX sa poljima iz predmeta. Jedan šablon daje dokument na latinici ili ćirilici; datum i iznos i slovima. Početna biblioteka: punomoćje, tužba, žalba i drugi obrasci.</p></article>
-      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16"/><path d="M8 16v-5M12 16V8M16 16v-7"/></svg><h3 data-i18n="of.c9">Izveštaji</h3><p data-i18n="of.c9d">Stanje predmeta, troškovnik, delovodnik, rokovi i ročišta za period, registar predmeta — kao DOCX i PDF/A.</p></article>
-      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M5 7h14M5 7l-2 6h4zM19 7l-2 6h4z"/><path d="M8 20h8"/></svg><h3 data-i18n="of.c10">Pravna baza</h3><p data-i18n="of.c10d">Propisi u redakcijama na dan, sudska praksa i mišljenja organa. Pretraga „član 20“, „члан 20“ i „clan 20“ nalazi isto.</p></article>
-    </div>
-
-    <div class="deadline reveal" id="deadline">
-      <div class="dl-text">
-        <p class="kicker" data-i18n="dl.kicker">Probajte</p>
-        <h3 data-i18n="dl.h">Rok računa kalkulator — korak po korak</h3>
-        <p data-i18n="dl.p">Izaberite datum dostave presude i pogledajte protokol obračuna roka za žalbu.</p>
-        <div class="dl-picks" role="group" aria-label="Datum dostave" data-i18n-aria="dl.aria">
-          <button type="button" data-d="0" aria-pressed="true">23.12.2026.</button>
-          <button type="button" data-d="1" aria-pressed="false">20.11.2026.</button>
-          <button type="button" data-d="2" aria-pressed="false">12.11.2026.</button>
-        </div>
-        <p class="dl-note" data-i18n="dl.note">Primer obračuna. U aplikaciji: 32 pravila, praznici (uključujući pravoslavni Uskrs) i protokol uz član zakona. Pravila koja advokat još nije potvrdio nose oznaku „zahteva proveru“. Za rok uvek odgovara advokat.</p>
-      </div>
-      <div class="dl-proto" aria-live="polite">
-        <div class="dl-rule"><span data-i18n="dl.rule">Žalba protiv presude · 15 dana · ZPP</span></div>
-        <ol id="dlSteps"></ol>
-      </div>
-    </div>
-
-    <div class="gallery reveal">
-      <figure class="shot"><div class="bar"><i></i><i></i><i></i><span>Kalkulatori</span></div><img src="img/05-kalkulatori.webp" width="1440" height="1290" loading="lazy" alt="Kalkulatori: rok za žalbu sa protokolom obračuna, advokatska tarifa i sudska taksa." data-i18n-alt="of.g1"></figure>
-      <figure class="shot"><div class="bar"><i></i><i></i><i></i><span>Novi predmet</span></div><img src="img/07-sukob-interesa.webp" width="1440" height="900" loading="lazy" alt="Provera sukoba interesa pri otvaranju novog predmeta." data-i18n-alt="of.g2"></figure>
-      <figure class="shot"><div class="bar"><i></i><i></i><i></i><span>Kalendar</span></div><img src="img/06-kalendar.webp" width="1440" height="900" loading="lazy" alt="Mesečni kalendar sa ročištima, rokovima, sastancima i zadacima." data-i18n-alt="of.g3"></figure>
-      <figure class="shot"><div class="bar"><i></i><i></i><i></i><span>Troškovnik</span></div><img src="img/08-troskovnik.webp" width="1440" height="900" loading="lazy" alt="Troškovnik predmeta sa poenima i iznosima po tarifi." data-i18n-alt="of.g4"></figure>
-    </div>
-    <p class="gallery-cap reveal" data-i18n="of.gcap">Snimci ekrana iz demo instalacije sa izmišljenim strankama i predmetima. Kliknite na snimak da ga uvećate.</p>
-
-    <div class="langs reveal">
-      <b lang="sr-Cyrl">Ћирилица</b><b>Latinica</b><b>English</b><b lang="ru">Русский</b>
-      <span data-i18n="of.langs">Svaki korisnik bira jezik interfejsa. Svetla i tamna tema.</span>
-    </div>
-  </div>
-</section>
-
 <!-- POREĐENJE -->
 <section class="sec paper-2" id="poredjenje">
   <div class="wrap">
@@ -429,13 +477,13 @@
       </div>
     </div>
 
-    <p class="method reveal" data-i18n="cm.method">Podaci o drugim proizvodima: stanje na dan 07.11.2026, prema javno dostupnim stranicama proizvođača i prodavnica aplikacija. Glava je ocenjena prema funkcijama koje postoje u trenutnoj verziji (novembar 2026). Brojevi u ćelijama vode na izvor. † — stranica ne dozvoljava automatski pristup, sadržaj je preuzet iz rezultata pretrage. Nazivi proizvoda pripadaju njihovim vlasnicima. Ako je nešto netačno ili zastarelo, javite nam i ispravićemo.</p>
+    <p class="method reveal" data-i18n="cm.method">Podaci o drugim proizvodima: stanje na dan 07.11.2026, prema javno dostupnim stranicama proizvođača i prodavnica aplikacija. Glava je ocenjena prema funkcijama koje postoje u trenutnoj verziji (decembar 2026). Brojevi u ćelijama vode na izvor. † — stranica ne dozvoljava automatski pristup, sadržaj je preuzet iz rezultata pretrage. Nazivi proizvoda pripadaju njihovim vlasnicima. Ako je nešto netačno ili zastarelo, javite nam i ispravićemo.</p>
 
     <div class="stronger reveal">
       <div><span class="tag" data-i18n="cm.honest">Iskreno</span><h3 data-i18n="cm.sh">Gde su drugi jači</h3></div>
       <ul>
         <li data-i18n-html="cm.s1"><b>Obim pravne baze</b> — Paragraf Lex i Kruna AI imaju velike gotove baze propisa i prakse. Pravnu bazu Glave pune operater i sama kancelarija; Glava radi uz komercijalnu bazu, ne umesto nje.</li>
-        <li data-i18n-html="cm.s2"><b>Fakturisanje</b> — ima ga pet od osam proizvoda. U Glavi je u planu.</li>
+        <li data-i18n-html="cm.s2"><b>E-fakture (SEF)</b> — Kancelarko ih navodi u svom paketu. Glava izdaje račune kao PDF sa IPS QR kodom, ali ih ne šalje u SEF.</li>
         <li data-i18n-html="cm.s3"><b>Mobilne aplikacije</b> — Paragraf, PravoVreme, Clio i Harvey. Glava za sada nudi pretplatu na kalendar na telefonu i podsetnike mejlom.</li>
       </ul>
     </div>
@@ -479,16 +527,16 @@
         <span class="tag" data-i18n="st.c.tag">U planu</span>
         <h3 data-i18n="st.c.h">Sledeće</h3>
         <ul>
-          <li data-i18n="st.c.1">Evidencija vremena, fakture i SEF.</li>
+          <li data-i18n="st.c.1">Slanje e-faktura u SEF.</li>
         </ul>
         <p class="muted" data-i18n="st.c.note">Bez obećanih datuma: najavljujemo kada je spremno.</p>
       </article>
     </div>
 
     <ol class="steps reveal">
-      <li><b data-i18n="st.s1">Prijavite se</b><span data-i18n="st.s1d">Ostavite kontakt i nekoliko reči o kancelariji.</span></li>
-      <li><b data-i18n="st.s2">Demonstracija, 30 minuta</b><span data-i18n="st.s2d">Akt iz Prijemne pošte, obračun roka i pitanje o predmetu — sa citatom i stranom.</span></li>
-      <li><b data-i18n="st.s3">Otvaramo vašu kancelariju</b><span data-i18n="st.s3d">U oblaku ili na vašem serveru, uz pomoć pri podešavanju modela.</span></li>
+      <li><b data-i18n="st.s1">Prijavite se</b><span data-i18n="st.s1d">Ime, kancelarija i advokatska komora u čiji ste imenik upisani.</span></li>
+      <li><b data-i18n="st.s2">Proveravamo upis u imeniku</b><span data-i18n="st.s2d">Probni pristup dobija advokat upisan u imenik — jedan pristup po kancelariji. Kancelariju otvaramo mi.</span></li>
+      <li><b data-i18n="st.s3">Unosite prvi akt</b><span data-i18n="st.s3d">Tri predmeta sa svim funkcijama. Četvrti traži pretplatu; rokovi, podsetnici i izvoz za unete predmete rade i dalje.</span></li>
     </ol>
   </div>
 </section>
@@ -502,11 +550,14 @@
     </div>
     <div class="faq reveal">
       <details open><summary data-i18n="fq.q1">Da li AI odlučuje umesto advokata?</summary><p data-i18n="fq.a1">Ne. AI u Glavi je pomoćnik, a ne izvršilac. Sve što menja predmet, kalendar ili delovodnik samo predlaže — zapis nastaje tek kada ga korisnik potvrdi, a rok potvrđuje advokat ili pripravnik.</p></details>
+      <details><summary data-i18n="fq.q8">Šta dobijam besplatno?</summary><p data-i18n="fq.a8">Tri predmeta sa svim funkcijama, bez kartice i bez vremenskog ograničenja. Predmet se broji od prvog akta koji Glava obradi; arhiviranje ne oslobađa mesto. Kada iskoristite sva tri, novi predmet traži pretplatu, a rokovi, podsetnici i izvoz za postojeće predmete rade i dalje. AI i prepoznavanje teksta u probnom pristupu imaju mesečno ograničenje.</p></details>
+      <details><summary data-i18n="fq.q9">Zašto proveravate upis u imeniku?</summary><p data-i18n="fq.a9">Probni pristup je namenjen advokatima, jedan po kancelariji. Zato upis proveravamo pre otvaranja. Posle prvog obrađenog akta ime, e-poštu i podatke o predmetu (sud, broj, stranke) menja operater na vaš zahtev; izmena ostaje u dnevniku i ne vraća iskorišćena mesta. Grešku u kucanju pre prvog akta ispravljate sami.</p></details>
       <details><summary data-i18n="fq.q2">Šta ako AI pogreši?</summary><p data-i18n="fq.a2">Provera citata je mašinska: potvrđuje da citat postoji u dokumentu, ne i da citat zaista podržava tvrdnju ili da je zaključak pravno tačan. Zato uz svaku tvrdnju stoji citat koji se otvara jednim klikom, a dugmad „citat je pogrešan“ i „odgovor je pogrešan“ skupljaju prijave. Odgovori AI-ja nisu pravno mišljenje.</p></details>
       <details><summary data-i18n="fq.q3">Gde su naši podaci?</summary><p data-i18n="fq.a3">Tamo gde izaberete: na serveru kancelarije ili u oblaku, gde svaka kancelarija ima zasebnu šemu baze. Po podrazumevanim pravilima strogo poverljivi spisi idu samo lokalnim modelima; klasu provajdera može da promeni samo vlasnik, uz obrazloženje, i to ostaje u dnevniku. Glava ne trenira modele na podacima kancelarije.</p></details>
       <details><summary data-i18n="fq.q4">Koji AI model Glava koristi?</summary><p data-i18n="fq.a4">Onaj koji izabere kancelarija: lokalni model na sopstvenom serveru ili provajder u oblaku, uz pravila o klasi poverljivosti. Glava nije vezana za jednog dobavljača. Bez podešenog modela i dalje rade dokumenti, OCR i pretraga po rečima.</p></details>
       <details><summary data-i18n="fq.q5">Da li Glava zamenjuje pravnu bazu?</summary><p data-i18n="fq.a5">Ne. Glava ima sopstvenu pravnu bazu — propise u redakcijama na dan, sudsku praksu i mišljenja organa koje unose operater i kancelarija — i na njoj proverava odgovore i nacrte. Velike komercijalne baze imaju širi obim; Glava radi uz njih i unutar vašeg predmeta.</p></details>
       <details><summary data-i18n="fq.q6">Da li radi na ćirilici?</summary><p data-i18n="fq.a6">Da. Interfejs je dostupan na srpskoj ćirilici i latinici, engleskom i ruskom. OCR, pretraga i provera citata razumeju oba pisma, a isti šablon daje dokument na latinici ili ćirilici.</p></details>
+      <details><summary data-i18n="fq.q7">Da li Glava šalje e-fakture u SEF?</summary><p data-i18n="fq.a7">Ne još. Glava izdaje račune, predračune i avansne račune kao PDF sa NBS IPS QR kodom i vodi uplate i dugovanja. Slanje e-faktura u SEF je u planu; do tada se e-faktura šalje kroz SEF ili drugi program.</p></details>
     </div>
   </div>
 </section>
@@ -515,13 +566,13 @@
 <section class="sec ink signup" id="prijava">
   <div class="wrap signup-grid">
     <div class="signup-copy reveal">
-      <p class="kicker" data-i18n="su.kicker">Rani pristup</p>
-      <h2 data-i18n-html="su.h2">Budite među prvim kancelarijama <span class="mark">koje rade sa Glavom</span></h2>
-      <p data-i18n="su.p">Ostavite podatke — javljamo se sa terminom za demonstraciju od 30 minuta, na primeru predmeta: akt iz Prijemne pošte, obračun roka i pitanje sa citatom i stranom.</p>
+      <p class="kicker" data-i18n="su.kicker">Probni pristup</p>
+      <h2 data-i18n-html="su.h2">Tri prava predmeta <span class="mark">besplatno</span></h2>
+      <p data-i18n="su.p">Ostavite podatke — proveravamo upis u imeniku advokata i javljamo se sa pristupom. Prvi korak u aplikaciji je jedan: akt i rok sa obračunom, na vašem predmetu.</p>
       <ul class="hero-points">
-        <li data-i18n="su.b1">Bez obaveze i bez plaćanja unapred</li>
-        <li data-i18n="su.b2">Pokazujemo na primeru predmeta, ne na slajdovima</li>
-        <li data-i18n="su.b3">Prijave obrađujemo redom kojim stižu</li>
+        <li data-i18n="su.b1">Bez kartice i bez vremenskog ograničenja</li>
+        <li data-i18n="su.b2">Jedan probni pristup po kancelariji</li>
+        <li data-i18n="su.b3">Izvoz predmeta ostaje dostupan u svakom trenutku</li>
       </ul>
     </div>
 
@@ -531,6 +582,7 @@
         <label><span data-i18n="su.name">Ime i prezime</span><input name="name" type="text" autocomplete="name" required></label>
         <label><span data-i18n="su.firm">Kancelarija</span><input name="firm" type="text" autocomplete="organization" required></label>
       </div>
+      <label><span data-i18n="su.bar">Advokatska komora u čiji ste imenik upisani</span><input name="bar" type="text" required></label>
       <div class="f-row">
         <label><span data-i18n="su.email">E-pošta</span><input name="email" type="email" autocomplete="email" required></label>
         <label><span data-i18n="su.phone">Telefon (opciono)</span><input name="phone" type="tel" autocomplete="tel"></label>
@@ -553,7 +605,7 @@
         </div>
       </fieldset>
       <label><span data-i18n="su.msg">Poruka (opciono)</span><textarea name="msg" rows="3"></textarea></label>
-      <p class="f-err" id="formErr" role="alert" hidden data-i18n="su.err">Unesite ime, kancelariju i ispravnu adresu e-pošte.</p>
+      <p class="f-err" id="formErr" role="alert" hidden data-i18n="su.err">Unesite ime, kancelariju, komoru i ispravnu adresu e-pošte.</p>
       <button class="btn btn-mark btn-wide" type="submit"><span data-i18n="su.send">Pošalji prijavu</span>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
       <p class="f-note" data-i18n="su.note">Ova strana ne šalje i ne čuva vaše podatke: dugme otvara vaš program za e-poštu sa pripremljenom porukom, koju šaljete sami.</p>
@@ -580,6 +632,8 @@
     <p data-i18n="fn.4">Tekstovi obrazaca u početnoj biblioteci su uzorci koje kancelarija proverava i prilagođava. Pozivanja na norme u nacrtima proveravaju se samo u aktima unetim u pravnu bazu. Kada se šablon sa latinice prevodi na ćirilicu, strana imena i retke reči treba proveriti.</p>
     <p data-i18n="fn.5">Prepoznavanje teksta (OCR) može da pogreši, naročito na lošim skenovima.</p>
     <p data-i18n="fn.6">Interaktivni primeri na ovoj strani su ilustracije na izmišljenim podacima. Snimci ekrana su iz demo instalacije sa izmišljenim strankama i predmetima; AI odgovori na snimcima dobijeni su test-modelom.</p>
+    <p data-i18n="fn.7">Računi iz Glave su pomoćna evidencija kancelarije, a ne knjigovodstveni program. Glava ne šalje e-fakture u SEF i ne izdaje fiskalne račune. Iznosi po tarifi nose oznaku „zahteva proveru“ dok ih advokat ne potvrdi; poreska pravila na računu proverite sa računovođom.</p>
+    <p data-i18n="fn.8">Probni pristup: tri predmeta, jedan pristup po kancelariji, po prijavi i posle provere upisa u imeniku advokata. Predmet se broji od prvog obrađenog akta. Za rokove koje Glava predloži važi isto što i za kalkulator: pravila koja nisu potvrđena nose oznaku „zahteva proveru“.</p>
   </div>
 </section>
 </main>
@@ -587,7 +641,7 @@
 <footer class="foot">
   <div class="wrap">
     <span data-i18n="ft.l">Glava — organizer i AI pomoćnik za advokatske kancelarije</span>
-    <span data-i18n="ft.r">Stanje: novembar 2026.</span>
+    <span data-i18n="ft.r">Stanje: decembar 2026.</span>
   </div>
 </footer>
 

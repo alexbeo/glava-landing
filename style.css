@@ -290,6 +290,10 @@ h1 { font-size: clamp(2.2rem, 3.7vw, 3.3rem); line-height: 1.07; margin-bottom: 
 .gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 28px; }
 .gallery .shot img { aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; }
 .gallery-cap { margin-top: 12px; font-size: .82rem; color: var(--muted); }
+.ink .gallery-cap { color: var(--on-ink-2); }
+.ink .card { color: var(--text); }
+.ink .cards + .gallery { margin-top: 40px; }
+.bill-note { margin-top: 28px; max-width: 900px; }
 .langs { margin-top: 40px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 22px; border-top: 1px solid var(--rule); padding-top: 24px; }
 .langs b { font-family: var(--serif); font-size: 1.5rem; font-weight: 600; }
 .langs span { color: var(--muted); font-size: .92rem; }
@@ -477,3 +481,7 @@ td sup { font-size: .68rem; color: var(--muted); } td sup a { color: inherit; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* act-to-deadline section */
+.rok .steps { margin-top: 0; }
+.rok .deadline { margin-top: 48px; }

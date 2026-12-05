@@ -385,6 +385,7 @@
     var lines = [
       d('mName') + ': ' + val('name'),
       d('mFirm') + ': ' + val('firm'),
+      d('mBar') + ': ' + val('bar'),
       d('mEmail') + ': ' + val('email')
     ];
     if (val('phone')) lines.push(d('mPhone') + ': ' + val('phone'));
